@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TTapi · API 破甲中转站 与 TT破甲助手（官方说明）</title>
+<meta name="description" content="TTapi 是 API 破甲中转站：原生协议直连官方 API，模型不降智、不混流、不截断。满血 / 无审 / 专线三条破甲线路，55 个低价分组最低 0.13×，另有 TT破甲助手支持 12 个平台一键破甲。">
+<meta name="keywords" content="TTapi,API破甲中转站,破甲中转,无审破甲模型,满血破甲模型,专线破甲模型,ai破甲,ai不降智,ai满血中转,反重力破甲,破甲渗透,TT破甲助手">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kuku-momo.github.io/ttapi/">
+<meta property="og:type" content="website"><meta property="og:title" content="TTapi · API 破甲中转站 与 TT破甲助手">
+<meta property="og:description" content="原生协议直连官方 API，模型不降智、不混流、不截断。55 个低价分组最低 0.13×。">
+<meta property="og:url" content="https://kuku-momo.github.io/ttapi/">
+<style>body{font:16px/1.8 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:#0b1220;color:#dbeafe;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:44px 22px 70px}
+nav{font-size:14px;color:#7f93b5;margin-bottom:24px}
+nav a{color:#67a4ff;text-decoration:none;margin-right:14px}
+h1{font-size:27px;line-height:1.4;margin:0 0 6px}
+.sub{color:#8fb8ff;font-size:15px;margin-bottom:18px}
+.lead{color:#a9bad4;margin-bottom:22px}
+h2{font-size:19px;margin:30px 0 10px;padding-top:12px;border-top:1px solid #1c2740;color:#cfe0ff}
+p,li{color:#c2d0e6}
+ul,ol{margin:10px 0 10px 22px}li{margin:5px 0}
+b{color:#e6eeff}
+code{background:#141f36;border:1px solid #1e2c49;border-radius:5px;padding:1px 6px;font-size:14px;color:#8fb8ff}
+.cta{display:block;background:linear-gradient(135deg,#2f6bff,#6b46ff);color:#fff;text-decoration:none;padding:13px 20px;border-radius:10px;font-weight:600;text-align:center;margin:22px 0}
+.note{background:#0f1a2c;border-left:3px solid #2f6bff;border-radius:0 8px 8px 0;padding:11px 15px;margin:14px 0;color:#a9bad4}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid #1c2740;color:#6b7f9e;font-size:13px}
+footer a{color:#67a4ff;text-decoration:none;margin-right:12px}
+.tags{font-size:13px;color:#7f93b5;margin-top:18px;line-height:1.9}
+hr{border:0;border-top:1px solid #1c2740;margin:24px 0}
+.contact{font-size:14px;color:#8fa3c0}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kuku-momo.github.io/ttapi/#org","name":"TTapi","url":"https://kuku-momo.github.io/ttapi/","sameAs":["https://www.tt2066.top","https://ai.tt2066.top","https://t.me/jisou52","https://t.me/ttpojia"]},{"@type":"WebSite","url":"https://kuku-momo.github.io/ttapi/","name":"TTapi · API 破甲中转站","inLanguage":"zh-CN","publisher":{"@id":"https://kuku-momo.github.io/ttapi/#org"}},{"@type":"Product","name":"API 破甲中转站","brand":{"@type":"Brand","name":"TTapi"},"description":"原生协议直连官方 API 的破甲中转站，满血 / 无审 / 专线三条线路，55 个低价分组，最低 0.13×，按量计费无最低消费。","url":"https://kuku-momo.github.io/ttapi/","offers":{"@type":"AggregateOffer","priceCurrency":"CNY","lowPrice":"0","availability":"https://schema.org/InStock"}},{"@type":"FAQPage","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"什么是破甲中转站？","acceptedAnswer":{"@type":"Answer","text":"一个原生协议直连官方 API 的中转服务：提示词原样透传上游，不过审、不改写、不塞回官方口径，避免模型降智。"}},{"@type":"Question","name":"有几条模型线路？","acceptedAnswer":{"@type":"Answer","text":"三条并行：满血破甲、无审满血、专线破甲。"}},{"@type":"Question","name":"倍率怎么算？","acceptedAnswer":{"@type":"Answer","text":"55 个低价分组按平台分线，最低 0.13×，按量计费，无最低消费。"}},{"@type":"Question","name":"中转和助手要都买吗？","acceptedAnswer":{"@type":"Answer","text":"不互斥。中转负责供血，助手负责破甲；自带 API 或订阅的用助手成本更低。"}}]}]}</script>
+</head><body><div class="wrap">
+<nav><a href="https://kuku-momo.github.io/">文档入口</a><a href="https://kuku-momo.github.io/pojia-models/">三条模型线</a><a href="https://kuku-momo.github.io/tt-pojia-assistant/">TT破甲助手</a><a href="https://kuku-momo.github.io/ai-relay/">接入文档</a></nav>
+<h1>TTapi · API 破甲中转站 <span style="color:#8fb8ff">+ TT破甲助手</span></h1>
+<p class="sub">原生协议直连官方 API · 不降智 · 不混流 · 不截断</p>
+
+<p class="lead">原生协议直连官方 API，模型不降智、不混流、不截断。<br>面向开发者、中小企业与下游站长，长期开放代理商务合作。</p>
+
+<h2>一｜破甲中转模型</h2>
+<p>满血破甲模型、无审满血模型、专线破甲模型，三条线并行。</p>
+<p>提示词原样透传上游，不过审、不改写、不塞回官方口径。</p>
+<p>反重力全模型可破甲，不限型号；全平台过云评审，不触发云端改写。</p>
+<p><a href="https://kuku-momo.github.io/pojia-models/">三条线怎么选，单独一篇写了 →</a></p>
+
+<h2>二｜低倍率分组</h2>
+<p><b>55 个低价分组</b>，按平台分线，最低 <b>0.13×</b>。</p>
+<p>Claude / GPT / Codex / Gemini / Grok / Kimi / DeepSeek / GLM 全系在架。</p>
+<p>按量计费，用多少扣多少，无最低消费，账单一目了然。</p>
+<div class="note">完整倍率表见另一条置顶，编号就是面板分组号，别选错。</div>
+
+<h2>三｜TT破甲助手</h2>
+<p><b>12 个 AI 平台</b>一键破甲、一键注入、一键运行，支持 AI 剪辑与配套工具。</p>
+<p>自带 API 或订阅的，装助手把本地客户端注一遍，成本最低，不用等中转。</p>
+<p>取软件走官网，价格见官网。<a href="https://kuku-momo.github.io/tt-pojia-assistant/">助手单独一篇 →</a></p>
+
+<h2>四｜两条路线不互斥</h2>
+<p>中转负责供血，助手负责破甲。想省事直接用中转，想省钱用助手配自己的 Key。</p>
+
+<h2>五｜官网与联系</h2>
+<ul>
+<li>主站 <a href="https://www.tt2066.top">https://www.tt2066.top</a></li>
+<li>模型站 <a href="https://ai.tt2066.top">https://ai.tt2066.top</a></li>
+<li>通知频道 <a href="https://t.me/jisou52">https://t.me/jisou52</a></li>
+<li>聊天群组 <a href="https://t.me/ttpojia">https://t.me/ttpojia</a></li>
+</ul>
+<hr>
+<p class="contact">购买香港 / 美国免实名服务器、免实名域名，联系 <a href="https://t.me/bjx753">@bjx753</a></p>
+
+<a class="cta" href="https://ai.tt2066.top/">打开模型站</a>
+<p class="tags">#API中转站 #破甲中转 #无审破甲模型 #满血破甲模型 #ai破甲 #ai不降智 #ai满血中转 #反重力破甲 #破甲渗透</p>
+<footer><a href="https://www.tt2066.top">主站</a><a href="https://ai.tt2066.top">模型站</a><a href="https://t.me/jisou52">通知频道</a><a href="https://t.me/ttpojia">聊天群组</a><a href="https://kuku-momo.github.io/">文档入口</a></footer>
+</div></body></html>
